@@ -51,16 +51,6 @@ body{
   min-width:170px;
 }
 
-.linkedin{
-  display:inline-block;
-  margin-bottom:10px;
-  font-size:14px;
-  color:var(--muted);
-  text-decoration:none;
-}
-.linkedin:hover{
-     text-decoration:underline;
-}
 
 .photo{
   width:120px;
@@ -91,7 +81,7 @@ body{
   justify-content:space-between;
   gap:14px;
   padding:10px 0;
-  border-bottom:1px solid #f0f0f0;
+  border-bottom:none;
 }
 .row:last-child{ 
     border-bottom:none; 
